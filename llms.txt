@@ -1,0 +1,3 @@
+# Research papers
+
+See [papers/llms.txt](https://shavner.github.io/papers/llms.txt) for a catalog of papers by Avner Strulov-Shlain with abstracts and links to PDF, HTML and Markdown full text.
